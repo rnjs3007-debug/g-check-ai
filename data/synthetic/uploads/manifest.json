@@ -1,0 +1,68 @@
+[
+  {
+    "file_name": "personal_exam_good.pdf",
+    "purpose": "application",
+    "document_type": "exam_proof",
+    "synthetic": true
+  },
+  {
+    "file_name": "personal_exam_bad.pdf",
+    "purpose": "application",
+    "document_type": "exam_proof",
+    "synthetic": true
+  },
+  {
+    "file_name": "personal_exam_ambiguous.pdf",
+    "purpose": "application",
+    "document_type": "exam_proof",
+    "synthetic": true
+  },
+  {
+    "file_name": "personal_exam_prose.pdf",
+    "purpose": "application",
+    "document_type": "exam_proof",
+    "synthetic": true
+  },
+  {
+    "file_name": "residence_good.pdf",
+    "purpose": "application",
+    "document_type": "residence_record",
+    "synthetic": true
+  },
+  {
+    "file_name": "residence_previous_month.pdf",
+    "purpose": "application",
+    "document_type": "residence_record",
+    "synthetic": true
+  },
+  {
+    "file_name": "receipt.pdf",
+    "purpose": "application",
+    "document_type": "exam_receipt",
+    "synthetic": true
+  },
+  {
+    "file_name": "business_good.pdf",
+    "purpose": "application",
+    "document_type": "business_registration",
+    "synthetic": true
+  },
+  {
+    "file_name": "business_mismatch.pdf",
+    "purpose": "application",
+    "document_type": "business_registration",
+    "synthetic": true
+  },
+  {
+    "file_name": "business_certificate.pdf",
+    "purpose": "application",
+    "document_type": "business_certificate",
+    "synthetic": true
+  },
+  {
+    "file_name": "business_scanned.pdf",
+    "purpose": "application",
+    "document_type": "business_registration",
+    "synthetic": true
+  }
+]

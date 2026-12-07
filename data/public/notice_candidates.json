@@ -1,0 +1,68 @@
+[
+  {
+    "notice_id": "jinju-2026-youth-exam-fee",
+    "title": "2026년 진주시 청년 자격증 응시료 지원사업",
+    "issuer": "진주시",
+    "source_url": "https://young.jinju.go.kr/young/business/read/112",
+    "source_file": "data/public/jinju_2026_youth_exam_fee_notice.pdf",
+    "applicant_type": "individual",
+    "region": {
+      "province": "경상남도",
+      "city": "진주시"
+    },
+    "application_status": "closed",
+    "opens_on": null,
+    "closes_on": null,
+    "last_verified_at": null,
+    "last_verified_on": "2026-09-30",
+    "demo_only": true,
+    "approval_status": "draft",
+    "check_supported": false,
+    "rules_version": null,
+    "review_note": "공식 안내 마감 표시 확인. PDF 기준표 초안은 팀 확인 전."
+  },
+  {
+    "notice_id": "changwon-2026-environment",
+    "title": "2026년 상반기 창원시 소상공인 소규모 경영환경 개선지원 사업",
+    "issuer": "창원시",
+    "source_url": "https://bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117571",
+    "source_file": "data/public/changwon_2026_environment_notice.hwp",
+    "applicant_type": "business",
+    "region": {
+      "province": "경상남도",
+      "city": "창원시"
+    },
+    "application_status": "closed",
+    "opens_on": "2026-01-26",
+    "closes_on": "2026-02-06",
+    "last_verified_at": null,
+    "last_verified_on": "2026-09-30",
+    "demo_only": true,
+    "approval_status": "draft",
+    "check_supported": false,
+    "rules_version": null,
+    "review_note": "공고 HWP의 5쪽 변환 PDF로 조건·지원항목·제출서류의 쪽 번호를 대조함. 신청 양식 서식 쪽과 정책 해석·수정 여부는 팀 확인 전."
+  },
+  {
+    "notice_id": "changwon-2026h2-environment",
+    "title": "2026년 하반기 창원시 소상공인 소규모 경영환경 개선지원 사업",
+    "issuer": "창원시",
+    "source_url": null,
+    "source_file": "data/public/changwon_2026h2_environment_notice.pdf",
+    "applicant_type": "business",
+    "region": {
+      "province": "경상남도",
+      "city": null
+    },
+    "application_status": "open",
+    "opens_on": "2026-09-28",
+    "closes_on": "2026-10-12",
+    "last_verified_at": null,
+    "last_verified_on": null,
+    "demo_only": false,
+    "approval_status": "draft",
+    "check_supported": false,
+    "rules_version": null,
+    "review_note": "PDF 기재 접수기간은 2026-09-28~10-12. 공식 수정 공지·실제 접수 상태·창원시 소재 직접 요건은 팀 확인 전. 승인 전 검수 불가."
+  }
+]

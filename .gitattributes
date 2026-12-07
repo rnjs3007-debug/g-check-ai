@@ -1,0 +1,7 @@
+*.pdf binary
+*.docx binary
+*.hwp binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+data/public/changwon_2026h2_rule_candidate.json -text

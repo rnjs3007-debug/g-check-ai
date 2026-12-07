@@ -1,0 +1,258 @@
+{
+  "timestamp_utc": "2026-10-04T21:47:37.175899+00:00",
+  "scenario": "synthetic personal 2 mismatches",
+  "check_id": "cfdd1410-81ad-4e74-b816-9686de12446d",
+  "model": "qwen3:1.7b",
+  "results": [
+    {
+      "run": 1,
+      "source": "ai",
+      "verified": true,
+      "fallback_reason": null,
+      "elapsed_ms": 6086,
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw": "{\n  \"summary\": \"서류의 값이 불일치하거나 날짜가 맞지 않아 조치를 수행해야 합니다.\",\n  \"steps\": [\n    {\n      \"item_id\": \"exam-name\",\n      \"reason\": \"신청 정보와 제출 서류의 값이 달라요.\",\n      \"action\": \"신청 정보의 이름이 틀렸다면 새 신청으로 다시 시작하고, 서류가 틀렸다면 맞는 서류를 다시 올리세요.\"\n    },\n    {\n      \"item_id\": \"exam-date\",\n      \"reason\": \"서류 날짜가 공고 기준에 맞지 않아요.\",\n      \"action\": \"서류의 응시일은 2025-12-31이에요. 공고 기준은 2026-01-01 이후예요. 기준에 맞는 새 응시확인서로 교체하세요.\"\n    }\n  ]\n}",
+          "parsed": true,
+          "valid": false,
+          "failure": "completed_action",
+          "failed_value": "서류의 값이 불일치하거나 날짜가 맞지 않아 조치를 수행해야 합니다."
+        },
+        {
+          "attempt": 2,
+          "raw": "{\n  \"summary\": \"서류가 값이 다릅니다.\",\n  \"steps\": [\n    {\n      \"item_id\": \"exam-name\",\n      \"reason\": \"신청 정보와 제출 서류의 값이 달라요.\",\n      \"action\": \"신청 정보의 이름이 틀렸다면 새 신청으로 다시 시작하고, 서류가 틀렸다면 맞는 서류를 다시 올리세요.\"\n    },\n    {\n      \"item_id\": \"exam-date\",\n      \"reason\": \"서류 날짜가 공고 기준에 맞지 않아요.\",\n      \"action\": \"서류의 응시일은 2025-12-31이에요. 공고 기준은 2026-01-01 이후예요. 기준에 맞는 새 응시확인서로 교체하세요.\"\n    }\n  ]\n}",
+          "parsed": true,
+          "valid": true,
+          "failure": null,
+          "failed_value": null
+        }
+      ]
+    },
+    {
+      "run": 2,
+      "source": "ai",
+      "verified": true,
+      "fallback_reason": null,
+      "elapsed_ms": 2814,
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw": "{\n  \"summary\": \"서류가 불일치하거나 날짜가 맞지 않아 조치를 수행해야 합니다.\",\n  \"steps\": [\n    {\n      \"item_id\": \"exam-name\",\n      \"reason\": \"신청 정보와 제출 서류의 값이 달라요.\",\n      \"action\": \"신청 정보의 이름이 틀렸다면 새 신청으로 다시 시작하고, 서류가 틀렸다면 맞는 서류를 다시 올리세요.\"\n    },\n    {\n      \"item_id\": \"exam-date\",\n      \"reason\": \"서류 날짜가 공고 기준에 맞지 않아요.\",\n      \"action\": \"서류의 응시일은 2025-12-31이에요. 공고 기준은 2026-01-01 이후예요. 기준에 맞는 새 응시확인서로 교체하세요.\"\n    }\n  ]\n}",
+          "parsed": true,
+          "valid": false,
+          "failure": "completed_action",
+          "failed_value": "서류가 불일치하거나 날짜가 맞지 않아 조치를 수행해야 합니다."
+        },
+        {
+          "attempt": 2,
+          "raw": "{\n  \"summary\": \"서류가 값이 다릅니다.\",\n  \"steps\": [\n    {\n      \"item_id\": \"exam-name\",\n      \"reason\": \"신청 정보와 제출 서류의 값이 달라요.\",\n      \"action\": \"신청 정보의 이름이 틀렸다면 새 신청으로 다시 시작하고, 서류가 틀렸다면 맞는 서류를 다시 올리세요.\"\n    },\n    {\n      \"item_id\": \"exam-date\",\n      \"reason\": \"서류 날짜가 공고 기준에 맞지 않아요.\",\n      \"action\": \"서류의 응시일은 2025-12-31이에요. 공고 기준은 2026-01-01 이후예요. 기준에 맞는 새 응시확인서로 교체하세요.\"\n    }\n  ]\n}",
+          "parsed": true,
+          "valid": true,
+          "failure": null,
+          "failed_value": null
+        }
+      ]
+    },
+    {
+      "run": 3,
+      "source": "ai",
+      "verified": true,
+      "fallback_reason": null,
+      "elapsed_ms": 2731,
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw": "{\n  \"summary\": \"서류가 불일치하거나 날짜가 맞지 않아 조치를 수행해야 합니다.\",\n  \"steps\": [\n    {\n      \"item_id\": \"exam-name\",\n      \"reason\": \"신청 정보와 제출 서류의 값이 달라요.\",\n      \"action\": \"신청 정보의 이름이 틀렸다면 새 신청으로 다시 시작하고, 서류가 틀렸다면 맞는 서류를 다시 올리세요.\"\n    },\n    {\n      \"item_id\": \"exam-date\",\n      \"reason\": \"서류 날짜가 공고 기준에 맞지 않아요.\",\n      \"action\": \"서류의 응시일은 2025-12-31이에요. 공고 기준은 2026-01-01 이후예요. 기준에 맞는 새 응시확인서로 교체하세요.\"\n    }\n  ]\n}",
+          "parsed": true,
+          "valid": false,
+          "failure": "completed_action",
+          "failed_value": "서류가 불일치하거나 날짜가 맞지 않아 조치를 수행해야 합니다."
+        },
+        {
+          "attempt": 2,
+          "raw": "{\n  \"summary\": \"서류가 값이 다릅니다.\",\n  \"steps\": [\n    {\n      \"item_id\": \"exam-name\",\n      \"reason\": \"신청 정보와 제출 서류의 값이 달라요.\",\n      \"action\": \"신청 정보의 이름이 틀렸다면 새 신청으로 다시 시작하고, 서류가 틀렸다면 맞는 서류를 다시 올리세요.\"\n    },\n    {\n      \"item_id\": \"exam-date\",\n      \"reason\": \"서류 날짜가 공고 기준에 맞지 않아요.\",\n      \"action\": \"서류의 응시일은 2025-12-31이에요. 공고 기준은 2026-01-01 이후예요. 기준에 맞는 새 응시확인서로 교체하세요.\"\n    }\n  ]\n}",
+          "parsed": true,
+          "valid": true,
+          "failure": null,
+          "failed_value": null
+        }
+      ]
+    },
+    {
+      "run": 4,
+      "source": "ai",
+      "verified": true,
+      "fallback_reason": null,
+      "elapsed_ms": 2766,
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw": "{\n  \"summary\": \"서류가 불일치하거나 날짜가 맞지 않아 조치를 수행해야 합니다.\",\n  \"steps\": [\n    {\n      \"item_id\": \"exam-name\",\n      \"reason\": \"신청 정보와 제출 서류의 값이 달라요.\",\n      \"action\": \"신청 정보의 이름이 틀렸다면 새 신청으로 다시 시작하고, 서류가 틀렸다면 맞는 서류를 다시 올리세요.\"\n    },\n    {\n      \"item_id\": \"exam-date\",\n      \"reason\": \"서류 날짜가 공고 기준에 맞지 않아요.\",\n      \"action\": \"서류의 응시일은 2025-12-31이에요. 공고 기준은 2026-01-01 이후예요. 기준에 맞는 새 응시확인서로 교체하세요.\"\n    }\n  ]\n}",
+          "parsed": true,
+          "valid": false,
+          "failure": "completed_action",
+          "failed_value": "서류가 불일치하거나 날짜가 맞지 않아 조치를 수행해야 합니다."
+        },
+        {
+          "attempt": 2,
+          "raw": "{\n  \"summary\": \"서류가 값이 다릅니다.\",\n  \"steps\": [\n    {\n      \"item_id\": \"exam-name\",\n      \"reason\": \"신청 정보와 제출 서류의 값이 달라요.\",\n      \"action\": \"신청 정보의 이름이 틀렸다면 새 신청으로 다시 시작하고, 서류가 틀렸다면 맞는 서류를 다시 올리세요.\"\n    },\n    {\n      \"item_id\": \"exam-date\",\n      \"reason\": \"서류 날짜가 공고 기준에 맞지 않아요.\",\n      \"action\": \"서류의 응시일은 2025-12-31이에요. 공고 기준은 2026-01-01 이후예요. 기준에 맞는 새 응시확인서로 교체하세요.\"\n    }\n  ]\n}",
+          "parsed": true,
+          "valid": true,
+          "failure": null,
+          "failed_value": null
+        }
+      ]
+    },
+    {
+      "run": 5,
+      "source": "ai",
+      "verified": true,
+      "fallback_reason": null,
+      "elapsed_ms": 2769,
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw": "{\n  \"summary\": \"서류가 불일치하거나 날짜가 맞지 않아 조치를 수행해야 합니다.\",\n  \"steps\": [\n    {\n      \"item_id\": \"exam-name\",\n      \"reason\": \"신청 정보와 제출 서류의 값이 달라요.\",\n      \"action\": \"신청 정보의 이름이 틀렸다면 새 신청으로 다시 시작하고, 서류가 틀렸다면 맞는 서류를 다시 올리세요.\"\n    },\n    {\n      \"item_id\": \"exam-date\",\n      \"reason\": \"서류 날짜가 공고 기준에 맞지 않아요.\",\n      \"action\": \"서류의 응시일은 2025-12-31이에요. 공고 기준은 2026-01-01 이후예요. 기준에 맞는 새 응시확인서로 교체하세요.\"\n    }\n  ]\n}",
+          "parsed": true,
+          "valid": false,
+          "failure": "completed_action",
+          "failed_value": "서류가 불일치하거나 날짜가 맞지 않아 조치를 수행해야 합니다."
+        },
+        {
+          "attempt": 2,
+          "raw": "{\n  \"summary\": \"서류가 값이 다릅니다.\",\n  \"steps\": [\n    {\n      \"item_id\": \"exam-name\",\n      \"reason\": \"신청 정보와 제출 서류의 값이 달라요.\",\n      \"action\": \"신청 정보의 이름이 틀렸다면 새 신청으로 다시 시작하고, 서류가 틀렸다면 맞는 서류를 다시 올리세요.\"\n    },\n    {\n      \"item_id\": \"exam-date\",\n      \"reason\": \"서류 날짜가 공고 기준에 맞지 않아요.\",\n      \"action\": \"서류의 응시일은 2025-12-31이에요. 공고 기준은 2026-01-01 이후예요. 기준에 맞는 새 응시확인서로 교체하세요.\"\n    }\n  ]\n}",
+          "parsed": true,
+          "valid": true,
+          "failure": null,
+          "failed_value": null
+        }
+      ]
+    },
+    {
+      "run": 6,
+      "source": "ai",
+      "verified": true,
+      "fallback_reason": null,
+      "elapsed_ms": 2752,
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw": "{\n  \"summary\": \"서류가 불일치하거나 날짜가 맞지 않아 조치를 수행해야 합니다.\",\n  \"steps\": [\n    {\n      \"item_id\": \"exam-name\",\n      \"reason\": \"신청 정보와 제출 서류의 값이 달라요.\",\n      \"action\": \"신청 정보의 이름이 틀렸다면 새 신청으로 다시 시작하고, 서류가 틀렸다면 맞는 서류를 다시 올리세요.\"\n    },\n    {\n      \"item_id\": \"exam-date\",\n      \"reason\": \"서류 날짜가 공고 기준에 맞지 않아요.\",\n      \"action\": \"서류의 응시일은 2025-12-31이에요. 공고 기준은 2026-01-01 이후예요. 기준에 맞는 새 응시확인서로 교체하세요.\"\n    }\n  ]\n}",
+          "parsed": true,
+          "valid": false,
+          "failure": "completed_action",
+          "failed_value": "서류가 불일치하거나 날짜가 맞지 않아 조치를 수행해야 합니다."
+        },
+        {
+          "attempt": 2,
+          "raw": "{\n  \"summary\": \"서류가 값이 다릅니다.\",\n  \"steps\": [\n    {\n      \"item_id\": \"exam-name\",\n      \"reason\": \"신청 정보와 제출 서류의 값이 달라요.\",\n      \"action\": \"신청 정보의 이름이 틀렸다면 새 신청으로 다시 시작하고, 서류가 틀렸다면 맞는 서류를 다시 올리세요.\"\n    },\n    {\n      \"item_id\": \"exam-date\",\n      \"reason\": \"서류 날짜가 공고 기준에 맞지 않아요.\",\n      \"action\": \"서류의 응시일은 2025-12-31이에요. 공고 기준은 2026-01-01 이후예요. 기준에 맞는 새 응시확인서로 교체하세요.\"\n    }\n  ]\n}",
+          "parsed": true,
+          "valid": true,
+          "failure": null,
+          "failed_value": null
+        }
+      ]
+    },
+    {
+      "run": 7,
+      "source": "ai",
+      "verified": true,
+      "fallback_reason": null,
+      "elapsed_ms": 2659,
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw": "{\n  \"summary\": \"서류가 불일치하거나 날짜가 맞지 않아 조치를 수행해야 합니다.\",\n  \"steps\": [\n    {\n      \"item_id\": \"exam-name\",\n      \"reason\": \"신청 정보와 제출 서류의 값이 달라요.\",\n      \"action\": \"신청 정보의 이름이 틀렸다면 새 신청으로 다시 시작하고, 서류가 틀렸다면 맞는 서류를 다시 올리세요.\"\n    },\n    {\n      \"item_id\": \"exam-date\",\n      \"reason\": \"서류 날짜가 공고 기준에 맞지 않아요.\",\n      \"action\": \"서류의 응시일은 2025-12-31이에요. 공고 기준은 2026-01-01 이후예요. 기준에 맞는 새 응시확인서로 교체하세요.\"\n    }\n  ]\n}",
+          "parsed": true,
+          "valid": false,
+          "failure": "completed_action",
+          "failed_value": "서류가 불일치하거나 날짜가 맞지 않아 조치를 수행해야 합니다."
+        },
+        {
+          "attempt": 2,
+          "raw": "{\n  \"summary\": \"서류가 값이 다릅니다.\",\n  \"steps\": [\n    {\n      \"item_id\": \"exam-name\",\n      \"reason\": \"신청 정보와 제출 서류의 값이 달라요.\",\n      \"action\": \"신청 정보의 이름이 틀렸다면 새 신청으로 다시 시작하고, 서류가 틀렸다면 맞는 서류를 다시 올리세요.\"\n    },\n    {\n      \"item_id\": \"exam-date\",\n      \"reason\": \"서류 날짜가 공고 기준에 맞지 않아요.\",\n      \"action\": \"서류의 응시일은 2025-12-31이에요. 공고 기준은 2026-01-01 이후예요. 기준에 맞는 새 응시확인서로 교체하세요.\"\n    }\n  ]\n}",
+          "parsed": true,
+          "valid": true,
+          "failure": null,
+          "failed_value": null
+        }
+      ]
+    },
+    {
+      "run": 8,
+      "source": "ai",
+      "verified": true,
+      "fallback_reason": null,
+      "elapsed_ms": 2632,
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw": "{\n  \"summary\": \"서류가 불일치하거나 날짜가 맞지 않아 조치를 수행해야 합니다.\",\n  \"steps\": [\n    {\n      \"item_id\": \"exam-name\",\n      \"reason\": \"신청 정보와 제출 서류의 값이 달라요.\",\n      \"action\": \"신청 정보의 이름이 틀렸다면 새 신청으로 다시 시작하고, 서류가 틀렸다면 맞는 서류를 다시 올리세요.\"\n    },\n    {\n      \"item_id\": \"exam-date\",\n      \"reason\": \"서류 날짜가 공고 기준에 맞지 않아요.\",\n      \"action\": \"서류의 응시일은 2025-12-31이에요. 공고 기준은 2026-01-01 이후예요. 기준에 맞는 새 응시확인서로 교체하세요.\"\n    }\n  ]\n}",
+          "parsed": true,
+          "valid": false,
+          "failure": "completed_action",
+          "failed_value": "서류가 불일치하거나 날짜가 맞지 않아 조치를 수행해야 합니다."
+        },
+        {
+          "attempt": 2,
+          "raw": "{\n  \"summary\": \"서류가 값이 다릅니다.\",\n  \"steps\": [\n    {\n      \"item_id\": \"exam-name\",\n      \"reason\": \"신청 정보와 제출 서류의 값이 달라요.\",\n      \"action\": \"신청 정보의 이름이 틀렸다면 새 신청으로 다시 시작하고, 서류가 틀렸다면 맞는 서류를 다시 올리세요.\"\n    },\n    {\n      \"item_id\": \"exam-date\",\n      \"reason\": \"서류 날짜가 공고 기준에 맞지 않아요.\",\n      \"action\": \"서류의 응시일은 2025-12-31이에요. 공고 기준은 2026-01-01 이후예요. 기준에 맞는 새 응시확인서로 교체하세요.\"\n    }\n  ]\n}",
+          "parsed": true,
+          "valid": true,
+          "failure": null,
+          "failed_value": null
+        }
+      ]
+    },
+    {
+      "run": 9,
+      "source": "ai",
+      "verified": true,
+      "fallback_reason": null,
+      "elapsed_ms": 2659,
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw": "{\n  \"summary\": \"서류가 불일치하거나 날짜가 맞지 않아 조치를 수행해야 합니다.\",\n  \"steps\": [\n    {\n      \"item_id\": \"exam-name\",\n      \"reason\": \"신청 정보와 제출 서류의 값이 달라요.\",\n      \"action\": \"신청 정보의 이름이 틀렸다면 새 신청으로 다시 시작하고, 서류가 틀렸다면 맞는 서류를 다시 올리세요.\"\n    },\n    {\n      \"item_id\": \"exam-date\",\n      \"reason\": \"서류 날짜가 공고 기준에 맞지 않아요.\",\n      \"action\": \"서류의 응시일은 2025-12-31이에요. 공고 기준은 2026-01-01 이후예요. 기준에 맞는 새 응시확인서로 교체하세요.\"\n    }\n  ]\n}",
+          "parsed": true,
+          "valid": false,
+          "failure": "completed_action",
+          "failed_value": "서류가 불일치하거나 날짜가 맞지 않아 조치를 수행해야 합니다."
+        },
+        {
+          "attempt": 2,
+          "raw": "{\n  \"summary\": \"서류가 값이 다릅니다.\",\n  \"steps\": [\n    {\n      \"item_id\": \"exam-name\",\n      \"reason\": \"신청 정보와 제출 서류의 값이 달라요.\",\n      \"action\": \"신청 정보의 이름이 틀렸다면 새 신청으로 다시 시작하고, 서류가 틀렸다면 맞는 서류를 다시 올리세요.\"\n    },\n    {\n      \"item_id\": \"exam-date\",\n      \"reason\": \"서류 날짜가 공고 기준에 맞지 않아요.\",\n      \"action\": \"서류의 응시일은 2025-12-31이에요. 공고 기준은 2026-01-01 이후예요. 기준에 맞는 새 응시확인서로 교체하세요.\"\n    }\n  ]\n}",
+          "parsed": true,
+          "valid": true,
+          "failure": null,
+          "failed_value": null
+        }
+      ]
+    },
+    {
+      "run": 10,
+      "source": "ai",
+      "verified": true,
+      "fallback_reason": null,
+      "elapsed_ms": 2648,
+      "attempts": [
+        {
+          "attempt": 1,
+          "raw": "{\n  \"summary\": \"서류가 불일치하거나 날짜가 맞지 않아 조치를 수행해야 합니다.\",\n  \"steps\": [\n    {\n      \"item_id\": \"exam-name\",\n      \"reason\": \"신청 정보와 제출 서류의 값이 달라요.\",\n      \"action\": \"신청 정보의 이름이 틀렸다면 새 신청으로 다시 시작하고, 서류가 틀렸다면 맞는 서류를 다시 올리세요.\"\n    },\n    {\n      \"item_id\": \"exam-date\",\n      \"reason\": \"서류 날짜가 공고 기준에 맞지 않아요.\",\n      \"action\": \"서류의 응시일은 2025-12-31이에요. 공고 기준은 2026-01-01 이후예요. 기준에 맞는 새 응시확인서로 교체하세요.\"\n    }\n  ]\n}",
+          "parsed": true,
+          "valid": false,
+          "failure": "completed_action",
+          "failed_value": "서류가 불일치하거나 날짜가 맞지 않아 조치를 수행해야 합니다."
+        },
+        {
+          "attempt": 2,
+          "raw": "{\n  \"summary\": \"서류가 값이 다릅니다.\",\n  \"steps\": [\n    {\n      \"item_id\": \"exam-name\",\n      \"reason\": \"신청 정보와 제출 서류의 값이 달라요.\",\n      \"action\": \"신청 정보의 이름이 틀렸다면 새 신청으로 다시 시작하고, 서류가 틀렸다면 맞는 서류를 다시 올리세요.\"\n    },\n    {\n      \"item_id\": \"exam-date\",\n      \"reason\": \"서류 날짜가 공고 기준에 맞지 않아요.\",\n      \"action\": \"서류의 응시일은 2025-12-31이에요. 공고 기준은 2026-01-01 이후예요. 기준에 맞는 새 응시확인서로 교체하세요.\"\n    }\n  ]\n}",
+          "parsed": true,
+          "valid": true,
+          "failure": null,
+          "failed_value": null
+        }
+      ]
+    }
+  ]
+}

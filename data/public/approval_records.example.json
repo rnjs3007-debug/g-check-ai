@@ -1,0 +1,10 @@
+[
+  {
+    "notice_id": "changwon-2026h2-environment",
+    "reviewers": ["아름", "지현"],
+    "reviewed_on": "YYYY-MM-DD",
+    "review_note": "두 팀원의 실제 원문 대조 결과를 기입하세요. 직접 지역 요건은 확인되지 않았으므로 자동 적격 판정에 사용하지 않는다",
+    "candidate_sha256": "현재_후보_조회_응답의_64자리_SHA256으로_교체",
+    "source_sha256": "현재_후보_조회_응답의_64자리_SHA256으로_교체"
+  }
+]

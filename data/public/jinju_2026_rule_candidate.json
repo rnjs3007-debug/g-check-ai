@@ -1,0 +1,31 @@
+{
+  "notice_id": "jinju-2026-youth-exam-fee",
+  "source_file": "jinju_2026_youth_exam_fee_notice.pdf",
+  "source_table": "jinju_2026_youth_exam_fee.md",
+  "approval_status": "draft",
+  "rules": [
+    {"rule_id":"jinju-application-period","kind":"manual_review","page":1,"quote":"신청기간 : 2026. 2. 11. ~ 연중","review_message":"공고의 신청기간은 2026. 2. 11.부터 연중으로 적혀 있습니다.","next_action":"공식 신청 화면에서 조기마감·변경 공지와 현재 접수 상태를 별도로 확인하세요."},
+    {"rule_id":"jinju-age","kind":"manual_review","page":1,"quote":"2026. 1. 1. 기준 18세 ~ 39세 (1986. 1. 2. ~ 2008. 1. 1. 출생자)","review_message":"기준일의 연령을 확인해야 합니다.","next_action":"생년월일 증빙과 2026-01-01 기준을 대조하세요."},
+    {"rule_id":"jinju-residence","kind":"manual_review","page":1,"quote":"시험응시일~신청일까지 진주시에 주민등록 주소를 두고 있는 자","review_message":"시험일부터 신청일까지의 주소 이력을 확인해야 합니다.","next_action":"주민등록초본의 주소 이력과 두 날짜를 대조하세요."},
+    {"rule_id":"jinju-unemployed","kind":"manual_review","page":1,"quote":"신청일 기준 미취업자(시험 응시 이후 취업 여부 무관)","review_message":"신청일 기준 미취업 여부를 확인해야 합니다.","next_action":"건강보험 자격 이력과 신청일을 사람에게 확인받으세요."},
+    {"rule_id":"jinju-exam-date","kind":"date_on_or_after","document_type":"exam_proof","field":"exam_date","cutoff":"2026-01-01","page":1,"quote":"2026. 1. 1.부터 실시한 시험의 실제 응시자"},
+    {"rule_id":"jinju-residence-record","kind":"manual_review","document_type":"residence_record","page":2,"quote":"주민등록초본 (신청월 발급분, 최근 1년간 주소 및 신고일 포함)","review_message":"초본의 최근 1년 주소·신고일 내역을 확인해야 합니다.","next_action":"주소·신고일이 포함됐는지 확인하세요. 신청월 발급일은 별도 날짜 규칙으로 비교합니다."},
+    {"rule_id":"jinju-residence-record-issue-month","kind":"date_same_month","document_type":"residence_record","field":"issued_on","expected_key":"application_date","page":2,"quote":"주민등록초본(신청월 발급분, 최근 1년간 주소 및 신고일 포함)"},
+    {"rule_id":"jinju-exam-proof","kind":"manual_review","document_type":"exam_proof","page":2,"quote":"응시사실 확인 자료(응시날짜가 표기된 응시확인서 또는 성적표 등)","review_message":"응시사실 자료의 날짜와 종류를 확인해야 합니다.","next_action":"응시확인서 또는 성적표에 실제 응시일이 있는지 확인하세요."},
+    {"rule_id":"jinju-receipt","kind":"manual_review","document_type":"exam_receipt","page":2,"quote":"응시료 결제 영수증(성명, 시험과목, 결제금액이 표기된 자료)","review_message":"영수증의 성명·과목·금액을 확인해야 합니다.","next_action":"세 필드와 신청 정보의 일치 여부를 확인하세요."},
+    {"rule_id":"jinju-insurance","kind":"manual_review","document_type":"health_insurance_record","page":2,"quote":"건강보험자격득실확인서(신청월 발급분/ 조회조건 전체 / 내역 전체선택)","review_message":"건강보험 자격득실 내역을 확인해야 합니다.","next_action":"전체 조회조건·내역 포함 여부를 확인하세요. 신청월 발급일은 별도 날짜 규칙으로 비교합니다."},
+    {"rule_id":"jinju-insurance-issue-month","kind":"date_same_month","document_type":"health_insurance_record","field":"issued_on","expected_key":"application_date","page":2,"quote":"건강보험자격득실확인서(신청월 발급분/ 조회조건 전체 / 내역 전체선택)"},
+    {"rule_id":"jinju-staged-exam","kind":"manual_review","page":2,"quote":"하나의 시험이 단계별 또는 실기/필기 등으로 나누어 있을 경우 각각을 1회로 봄","review_message":"단계별·실기/필기 시험은 각각 신청 1회로 계산합니다.","next_action":"응시 단계별 신청 횟수를 사람에게 확인받아 연 2회 한도와 대조하세요."},
+    {"rule_id":"jinju-bank-copy","kind":"manual_review","document_type":"bank_account_copy","page":2,"quote":"통장사본(신청자 본인 명의)","review_message":"통장 명의가 신청자 본인인지 확인해야 합니다.","next_action":"신청자와 통장 명의를 비교하세요."},
+    {"rule_id":"jinju-system-application","kind":"manual_review","page":2,"quote":"사업 신청서 (시스템 입력)","review_message":"공식 신청 화면의 사업 신청서 입력을 확인해야 합니다.","next_action":"공식 신청 화면에서 사업 신청서를 작성하세요."},
+    {"rule_id":"jinju-system-consent","kind":"manual_review","page":2,"quote":"응시료 지원 유의사항 확인서(시스템 입력)","review_message":"공식 신청 화면의 유의사항 확인서 입력을 확인해야 합니다.","next_action":"공식 신청 화면에서 응시료 지원 유의사항을 확인하세요."},
+    {"rule_id":"jinju-eligible-subject","kind":"manual_review","page":3,"quote":"지원과목에 명시되지 않은 시험 종목은 지원 불가","review_message":"시험 종목의 지원 대상 여부를 확인해야 합니다.","next_action":"공고 지원 과목 목록 또는 Q-Net의 국가기술자격 여부를 확인하세요."},
+    {"rule_id":"jinju-actual-exam","kind":"manual_review","document_type":"exam_proof","page":3,"quote":"반드시 시험에 실제 응시한 이후에 신청하여야 합니다.","review_message":"실제 응시 이후 신청했는지 확인해야 합니다.","next_action":"접수증만 있는 경우 인정하지 말고 응시 증빙과 신청일을 확인하세요."},
+    {"rule_id":"jinju-annual-limit","kind":"manual_review","page":1,"quote":"1인당 연 2회, 10만원 한도","review_message":"연간 신청 횟수와 금액을 확인해야 합니다.","next_action":"올해 지원 이력과 이번 응시료를 합산해 한도를 확인하세요."},
+    {"rule_id":"jinju-excess-not-paid","kind":"manual_review","page":3,"quote":"신청금액이 지원 상한액(10만원) 초과 시, 초과금액은 지급하지 않습니다.","review_message":"신청금액이 10만 원을 넘으면 초과분은 지급되지 않습니다.","next_action":"신청금액과 10만 원 한도를 대조하고 초과분 미지급을 안내하세요."},
+    {"rule_id":"jinju-early-close","kind":"manual_review","page":3,"quote":"신청자가 많을 경우 사업이 조기 마감될 수 있으며 이 경우 신청 순번 기준으로 선착순 선정","review_message":"공고의 현재 접수 상태를 확인해야 합니다.","next_action":"공식 안내의 마감 표시와 확인일을 대조하세요."},
+    {"rule_id":"jinju-supplement","kind":"manual_review","page":3,"quote":"서류의 보완이 필요한 경우 보완 요청을 할 수 있으며, 요구기한까지 미제출 시 부적격 처리될 수 있습니다.","review_message":"보완 요청을 받으면 요구기한 내 제출 여부를 확인해야 합니다.","next_action":"기한 내 미제출 시 부적격 처리될 수 있음을 안내하고 공식 요청 기한을 확인하세요."},
+    {"rule_id":"jinju-notice-change","kind":"manual_review","page":3,"quote":"변경된 사항은 진주시 홈페이지 및 진주시 청년 온라인 플랫폼 홈페이지에 게시됩니다.","review_message":"공고 변경사항의 게시 여부를 확인해야 합니다.","next_action":"진주시 홈페이지와 청년 온라인 플랫폼의 최신 변경 공지를 대조하세요."},
+    {"rule_id":"jinju-online-only","kind":"manual_review","page":3,"quote":"진주시 청년 온라인 플랫폼을 통한 온라인 신청만 가능하며 방문/우편 제출 불가","review_message":"제출 경로를 안내해야 합니다.","next_action":"온라인 신청만 가능하며 방문·우편은 불가하다고 표시하세요."}
+  ]
+}

@@ -1,0 +1,7 @@
+fastapi==0.142.1
+uvicorn==0.54.0
+python-multipart==0.0.32
+pypdf==6.19.0
+pypdfium2==5.13.0
+rapidocr==3.9.2
+onnxruntime==1.30.0

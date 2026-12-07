@@ -1,0 +1,675 @@
+{
+  "measured_at_utc": "2026-10-04T12:45:14.319300+00:00",
+  "environment": "synthetic verification server 127.0.0.1:18081",
+  "profile_id": "89a2336d-9b46-400f-9376-fdeb2780a95c",
+  "application_id": "8890b4b3-c904-46c0-bbb1-3b00f61b3e8e",
+  "scenario": "personal_exam_bad.pdf + residence_good.pdf, application_date 2026-09-30",
+  "ai_status_before": {
+    "enabled": true,
+    "model": "qwen3:1.7b",
+    "endpoint": "http://127.0.0.1:11434",
+    "embedding_model": "bge-m3",
+    "loaded": true,
+    "state": "ready"
+  },
+  "records": [
+    {
+      "run": 1,
+      "kind": "explanation",
+      "elapsed_ms": 752,
+      "source": "llm",
+      "verified": true,
+      "fallback_reason": null,
+      "model": "qwen3:1.7b",
+      "check_id": "7606ac2b-c72d-4232-bfec-061b24af4b7e",
+      "statuses": {
+        "exam-date": "mismatch",
+        "exam-name": "mismatch",
+        "residence-month": "ok"
+      }
+    },
+    {
+      "run": 1,
+      "kind": "repair_plan",
+      "elapsed_ms": 3813,
+      "source": "rule",
+      "verified": false,
+      "fallback_reason": "validation_failed",
+      "step_count": 2
+    },
+    {
+      "run": 1,
+      "kind": "ask_why",
+      "elapsed_ms": 1624,
+      "source": "rule",
+      "verified": false,
+      "fallback_reason": "answer_invalid",
+      "scope": "in_scope",
+      "failures": [
+        {
+          "stage": "answer",
+          "attempt": 1,
+          "reason_code": "ungrounded_number_or_date"
+        },
+        {
+          "stage": "answer",
+          "attempt": 2,
+          "reason_code": "item_out_of_scope"
+        }
+      ]
+    },
+    {
+      "run": 1,
+      "kind": "ask_priority",
+      "elapsed_ms": 572,
+      "source": "ai",
+      "verified": true,
+      "fallback_reason": null,
+      "scope": "in_scope",
+      "failures": []
+    },
+    {
+      "run": 1,
+      "kind": "ask_next",
+      "elapsed_ms": 5,
+      "source": "rule",
+      "verified": false,
+      "fallback_reason": null,
+      "scope": "in_scope",
+      "failures": []
+    },
+    {
+      "run": 2,
+      "kind": "explanation",
+      "elapsed_ms": 1424,
+      "source": "llm",
+      "verified": true,
+      "fallback_reason": null,
+      "model": "qwen3:1.7b",
+      "check_id": "ecf4daa7-b38d-4cda-b8b8-20f3e71a6735",
+      "statuses": {
+        "exam-date": "mismatch",
+        "exam-name": "mismatch",
+        "residence-month": "ok"
+      }
+    },
+    {
+      "run": 2,
+      "kind": "repair_plan",
+      "elapsed_ms": 3757,
+      "source": "rule",
+      "verified": false,
+      "fallback_reason": "validation_failed",
+      "step_count": 2
+    },
+    {
+      "run": 2,
+      "kind": "ask_why",
+      "elapsed_ms": 1672,
+      "source": "rule",
+      "verified": false,
+      "fallback_reason": "answer_invalid",
+      "scope": "in_scope",
+      "failures": [
+        {
+          "stage": "answer",
+          "attempt": 1,
+          "reason_code": "ungrounded_number_or_date"
+        },
+        {
+          "stage": "answer",
+          "attempt": 2,
+          "reason_code": "item_out_of_scope"
+        }
+      ]
+    },
+    {
+      "run": 2,
+      "kind": "ask_priority",
+      "elapsed_ms": 573,
+      "source": "ai",
+      "verified": true,
+      "fallback_reason": null,
+      "scope": "in_scope",
+      "failures": []
+    },
+    {
+      "run": 2,
+      "kind": "ask_next",
+      "elapsed_ms": 5,
+      "source": "rule",
+      "verified": false,
+      "fallback_reason": null,
+      "scope": "in_scope",
+      "failures": []
+    },
+    {
+      "run": 3,
+      "kind": "explanation",
+      "elapsed_ms": 1455,
+      "source": "llm",
+      "verified": true,
+      "fallback_reason": null,
+      "model": "qwen3:1.7b",
+      "check_id": "93cd46e6-419d-4de5-a3b2-06584f2a80fe",
+      "statuses": {
+        "exam-date": "mismatch",
+        "exam-name": "mismatch",
+        "residence-month": "ok"
+      }
+    },
+    {
+      "run": 3,
+      "kind": "repair_plan",
+      "elapsed_ms": 3839,
+      "source": "rule",
+      "verified": false,
+      "fallback_reason": "validation_failed",
+      "step_count": 2
+    },
+    {
+      "run": 3,
+      "kind": "ask_why",
+      "elapsed_ms": 1680,
+      "source": "rule",
+      "verified": false,
+      "fallback_reason": "answer_invalid",
+      "scope": "in_scope",
+      "failures": [
+        {
+          "stage": "answer",
+          "attempt": 1,
+          "reason_code": "ungrounded_number_or_date"
+        },
+        {
+          "stage": "answer",
+          "attempt": 2,
+          "reason_code": "item_out_of_scope"
+        }
+      ]
+    },
+    {
+      "run": 3,
+      "kind": "ask_priority",
+      "elapsed_ms": 579,
+      "source": "ai",
+      "verified": true,
+      "fallback_reason": null,
+      "scope": "in_scope",
+      "failures": []
+    },
+    {
+      "run": 3,
+      "kind": "ask_next",
+      "elapsed_ms": 6,
+      "source": "rule",
+      "verified": false,
+      "fallback_reason": null,
+      "scope": "in_scope",
+      "failures": []
+    },
+    {
+      "run": 4,
+      "kind": "explanation",
+      "elapsed_ms": 1372,
+      "source": "llm",
+      "verified": true,
+      "fallback_reason": null,
+      "model": "qwen3:1.7b",
+      "check_id": "42b56e94-eb42-419b-b75f-6a511a97a7a4",
+      "statuses": {
+        "exam-date": "mismatch",
+        "exam-name": "mismatch",
+        "residence-month": "ok"
+      }
+    },
+    {
+      "run": 4,
+      "kind": "repair_plan",
+      "elapsed_ms": 3752,
+      "source": "rule",
+      "verified": false,
+      "fallback_reason": "validation_failed",
+      "step_count": 2
+    },
+    {
+      "run": 4,
+      "kind": "ask_why",
+      "elapsed_ms": 1655,
+      "source": "rule",
+      "verified": false,
+      "fallback_reason": "answer_invalid",
+      "scope": "in_scope",
+      "failures": [
+        {
+          "stage": "answer",
+          "attempt": 1,
+          "reason_code": "ungrounded_number_or_date"
+        },
+        {
+          "stage": "answer",
+          "attempt": 2,
+          "reason_code": "item_out_of_scope"
+        }
+      ]
+    },
+    {
+      "run": 4,
+      "kind": "ask_priority",
+      "elapsed_ms": 588,
+      "source": "ai",
+      "verified": true,
+      "fallback_reason": null,
+      "scope": "in_scope",
+      "failures": []
+    },
+    {
+      "run": 4,
+      "kind": "ask_next",
+      "elapsed_ms": 5,
+      "source": "rule",
+      "verified": false,
+      "fallback_reason": null,
+      "scope": "in_scope",
+      "failures": []
+    },
+    {
+      "run": 5,
+      "kind": "explanation",
+      "elapsed_ms": 1399,
+      "source": "llm",
+      "verified": true,
+      "fallback_reason": null,
+      "model": "qwen3:1.7b",
+      "check_id": "8f77a3b9-a510-48f5-9a96-fded35414f21",
+      "statuses": {
+        "exam-date": "mismatch",
+        "exam-name": "mismatch",
+        "residence-month": "ok"
+      }
+    },
+    {
+      "run": 5,
+      "kind": "repair_plan",
+      "elapsed_ms": 3784,
+      "source": "rule",
+      "verified": false,
+      "fallback_reason": "validation_failed",
+      "step_count": 2
+    },
+    {
+      "run": 5,
+      "kind": "ask_why",
+      "elapsed_ms": 1702,
+      "source": "rule",
+      "verified": false,
+      "fallback_reason": "answer_invalid",
+      "scope": "in_scope",
+      "failures": [
+        {
+          "stage": "answer",
+          "attempt": 1,
+          "reason_code": "ungrounded_number_or_date"
+        },
+        {
+          "stage": "answer",
+          "attempt": 2,
+          "reason_code": "item_out_of_scope"
+        }
+      ]
+    },
+    {
+      "run": 5,
+      "kind": "ask_priority",
+      "elapsed_ms": 596,
+      "source": "ai",
+      "verified": true,
+      "fallback_reason": null,
+      "scope": "in_scope",
+      "failures": []
+    },
+    {
+      "run": 5,
+      "kind": "ask_next",
+      "elapsed_ms": 5,
+      "source": "rule",
+      "verified": false,
+      "fallback_reason": null,
+      "scope": "in_scope",
+      "failures": []
+    },
+    {
+      "run": 6,
+      "kind": "explanation",
+      "elapsed_ms": 1391,
+      "source": "llm",
+      "verified": true,
+      "fallback_reason": null,
+      "model": "qwen3:1.7b",
+      "check_id": "e41afc54-c31d-423f-ad04-8644c1494252",
+      "statuses": {
+        "exam-date": "mismatch",
+        "exam-name": "mismatch",
+        "residence-month": "ok"
+      }
+    },
+    {
+      "run": 6,
+      "kind": "repair_plan",
+      "elapsed_ms": 3778,
+      "source": "rule",
+      "verified": false,
+      "fallback_reason": "validation_failed",
+      "step_count": 2
+    },
+    {
+      "run": 6,
+      "kind": "ask_why",
+      "elapsed_ms": 1619,
+      "source": "rule",
+      "verified": false,
+      "fallback_reason": "answer_invalid",
+      "scope": "in_scope",
+      "failures": [
+        {
+          "stage": "answer",
+          "attempt": 1,
+          "reason_code": "ungrounded_number_or_date"
+        },
+        {
+          "stage": "answer",
+          "attempt": 2,
+          "reason_code": "item_out_of_scope"
+        }
+      ]
+    },
+    {
+      "run": 6,
+      "kind": "ask_priority",
+      "elapsed_ms": 567,
+      "source": "ai",
+      "verified": true,
+      "fallback_reason": null,
+      "scope": "in_scope",
+      "failures": []
+    },
+    {
+      "run": 6,
+      "kind": "ask_next",
+      "elapsed_ms": 5,
+      "source": "rule",
+      "verified": false,
+      "fallback_reason": null,
+      "scope": "in_scope",
+      "failures": []
+    },
+    {
+      "run": 7,
+      "kind": "explanation",
+      "elapsed_ms": 1383,
+      "source": "llm",
+      "verified": true,
+      "fallback_reason": null,
+      "model": "qwen3:1.7b",
+      "check_id": "01ce80fb-2633-4bb2-a05a-f5a765eabc8e",
+      "statuses": {
+        "exam-date": "mismatch",
+        "exam-name": "mismatch",
+        "residence-month": "ok"
+      }
+    },
+    {
+      "run": 7,
+      "kind": "repair_plan",
+      "elapsed_ms": 3729,
+      "source": "rule",
+      "verified": false,
+      "fallback_reason": "validation_failed",
+      "step_count": 2
+    },
+    {
+      "run": 7,
+      "kind": "ask_why",
+      "elapsed_ms": 1629,
+      "source": "rule",
+      "verified": false,
+      "fallback_reason": "answer_invalid",
+      "scope": "in_scope",
+      "failures": [
+        {
+          "stage": "answer",
+          "attempt": 1,
+          "reason_code": "ungrounded_number_or_date"
+        },
+        {
+          "stage": "answer",
+          "attempt": 2,
+          "reason_code": "item_out_of_scope"
+        }
+      ]
+    },
+    {
+      "run": 7,
+      "kind": "ask_priority",
+      "elapsed_ms": 576,
+      "source": "ai",
+      "verified": true,
+      "fallback_reason": null,
+      "scope": "in_scope",
+      "failures": []
+    },
+    {
+      "run": 7,
+      "kind": "ask_next",
+      "elapsed_ms": 5,
+      "source": "rule",
+      "verified": false,
+      "fallback_reason": null,
+      "scope": "in_scope",
+      "failures": []
+    },
+    {
+      "run": 8,
+      "kind": "explanation",
+      "elapsed_ms": 1393,
+      "source": "llm",
+      "verified": true,
+      "fallback_reason": null,
+      "model": "qwen3:1.7b",
+      "check_id": "0d71dc3d-ff92-4d05-8884-fd8f2edf6773",
+      "statuses": {
+        "exam-date": "mismatch",
+        "exam-name": "mismatch",
+        "residence-month": "ok"
+      }
+    },
+    {
+      "run": 8,
+      "kind": "repair_plan",
+      "elapsed_ms": 3786,
+      "source": "rule",
+      "verified": false,
+      "fallback_reason": "validation_failed",
+      "step_count": 2
+    },
+    {
+      "run": 8,
+      "kind": "ask_why",
+      "elapsed_ms": 1666,
+      "source": "rule",
+      "verified": false,
+      "fallback_reason": "answer_invalid",
+      "scope": "in_scope",
+      "failures": [
+        {
+          "stage": "answer",
+          "attempt": 1,
+          "reason_code": "ungrounded_number_or_date"
+        },
+        {
+          "stage": "answer",
+          "attempt": 2,
+          "reason_code": "item_out_of_scope"
+        }
+      ]
+    },
+    {
+      "run": 8,
+      "kind": "ask_priority",
+      "elapsed_ms": 589,
+      "source": "ai",
+      "verified": true,
+      "fallback_reason": null,
+      "scope": "in_scope",
+      "failures": []
+    },
+    {
+      "run": 8,
+      "kind": "ask_next",
+      "elapsed_ms": 5,
+      "source": "rule",
+      "verified": false,
+      "fallback_reason": null,
+      "scope": "in_scope",
+      "failures": []
+    },
+    {
+      "run": 9,
+      "kind": "explanation",
+      "elapsed_ms": 1464,
+      "source": "llm",
+      "verified": true,
+      "fallback_reason": null,
+      "model": "qwen3:1.7b",
+      "check_id": "eeb34343-af6a-4ffd-9813-c5e3c167a074",
+      "statuses": {
+        "exam-date": "mismatch",
+        "exam-name": "mismatch",
+        "residence-month": "ok"
+      }
+    },
+    {
+      "run": 9,
+      "kind": "repair_plan",
+      "elapsed_ms": 3712,
+      "source": "rule",
+      "verified": false,
+      "fallback_reason": "validation_failed",
+      "step_count": 2
+    },
+    {
+      "run": 9,
+      "kind": "ask_why",
+      "elapsed_ms": 1611,
+      "source": "rule",
+      "verified": false,
+      "fallback_reason": "answer_invalid",
+      "scope": "in_scope",
+      "failures": [
+        {
+          "stage": "answer",
+          "attempt": 1,
+          "reason_code": "ungrounded_number_or_date"
+        },
+        {
+          "stage": "answer",
+          "attempt": 2,
+          "reason_code": "item_out_of_scope"
+        }
+      ]
+    },
+    {
+      "run": 9,
+      "kind": "ask_priority",
+      "elapsed_ms": 589,
+      "source": "ai",
+      "verified": true,
+      "fallback_reason": null,
+      "scope": "in_scope",
+      "failures": []
+    },
+    {
+      "run": 9,
+      "kind": "ask_next",
+      "elapsed_ms": 5,
+      "source": "rule",
+      "verified": false,
+      "fallback_reason": null,
+      "scope": "in_scope",
+      "failures": []
+    },
+    {
+      "run": 10,
+      "kind": "explanation",
+      "elapsed_ms": 1402,
+      "source": "llm",
+      "verified": true,
+      "fallback_reason": null,
+      "model": "qwen3:1.7b",
+      "check_id": "4ea0cc6c-326c-4836-8f85-0eed9a6630af",
+      "statuses": {
+        "exam-date": "mismatch",
+        "exam-name": "mismatch",
+        "residence-month": "ok"
+      }
+    },
+    {
+      "run": 10,
+      "kind": "repair_plan",
+      "elapsed_ms": 3722,
+      "source": "rule",
+      "verified": false,
+      "fallback_reason": "validation_failed",
+      "step_count": 2
+    },
+    {
+      "run": 10,
+      "kind": "ask_why",
+      "elapsed_ms": 1682,
+      "source": "rule",
+      "verified": false,
+      "fallback_reason": "answer_invalid",
+      "scope": "in_scope",
+      "failures": [
+        {
+          "stage": "answer",
+          "attempt": 1,
+          "reason_code": "ungrounded_number_or_date"
+        },
+        {
+          "stage": "answer",
+          "attempt": 2,
+          "reason_code": "item_out_of_scope"
+        }
+      ]
+    },
+    {
+      "run": 10,
+      "kind": "ask_priority",
+      "elapsed_ms": 569,
+      "source": "ai",
+      "verified": true,
+      "fallback_reason": null,
+      "scope": "in_scope",
+      "failures": []
+    },
+    {
+      "run": 10,
+      "kind": "ask_next",
+      "elapsed_ms": 5,
+      "source": "rule",
+      "verified": false,
+      "fallback_reason": null,
+      "scope": "in_scope",
+      "failures": []
+    }
+  ],
+  "ai_status_after": {
+    "enabled": true,
+    "model": "qwen3:1.7b",
+    "endpoint": "http://127.0.0.1:11434",
+    "embedding_model": "bge-m3",
+    "loaded": true,
+    "state": "ready"
+  }
+}
